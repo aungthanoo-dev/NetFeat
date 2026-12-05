@@ -1,0 +1,68 @@
+@ResilienceApi_HostAddress = http://localhost:5093
+
+GET {{ResilienceApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/plain/healthy
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/resilient/healthy
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/plain/retry
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/resilient/retry
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/plain/attempt-timeout
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/resilient/attempt-timeout
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/plain/total-timeout
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/resilient/total-timeout
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/plain/concurrency-limit
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/resilient/concurrency-limit
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/plain/fallback
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/resilient/fallback
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/plain/hedging
+Accept: application/json
+
+###
+GET {{ResilienceApi_HostAddress}}/resilience/resilient/hedging
+Accept: application/json
+
+### Open the circuit on a fresh process
+GET {{ResilienceApi_HostAddress}}/resilience/resilient/circuit-failure
+Accept: application/json
+
+### Run immediately, then again after 15 seconds to see recovery
+GET {{ResilienceApi_HostAddress}}/resilience/resilient/circuit-recovery
+Accept: application/json

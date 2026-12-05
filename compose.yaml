@@ -11,3 +11,9 @@
       context: .
       dockerfile: RateLimitApi/Dockerfile
 
+  resilienceapi:
+    image: resilienceapi
+    build:
+      context: .
+      dockerfile: ResilienceApi/Dockerfile
+
